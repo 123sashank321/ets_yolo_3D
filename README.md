@@ -223,10 +223,6 @@ python3 run_realsense_dual_depth.py
 | **'a'** | Show all windows |
 | **'q' / ESC** | Quit application |
 
-### Mouse Interaction
-
-- **Left Click** on any window to get precise depth measurement at that pixel
-
 ## Configuration
 
 Edit `run_realsense_dual_depth.py` (lines ~140-160) to customize settings:
